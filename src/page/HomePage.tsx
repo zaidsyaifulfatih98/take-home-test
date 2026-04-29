@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 export default function HomePage (){
-  const initialData : [number,number] [] = [[6,2],[4,3],[5,1],[3,4],[1,1],[3,4],[1,2]]
+  const initialData : [number,number] [] = [[6,2],[4,3],[5,1],[3,3],[1,1],[3,4],[1,2]]
   const [dominoes, setDominoes] = useState <[Number,Number] []> (initialData)
 
   // double number
@@ -58,7 +58,7 @@ export default function HomePage (){
           </div>
           <div className="flex flex-wrap gap-2">
 
-              {dominoes.map((item :any, index)=>{
+              {[...dominoes].map((item :any, index)=>{
                   return (
                     
                   <div key={index}
