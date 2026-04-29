@@ -1,44 +1,61 @@
 [
   {
-    "id": 1,
-    "title": "Senior Full-Stack Developer",
-    "company": "Tech Solutions Inc.",
-    "location": "Jakarta, Indonesia",
-    "period": "2023 - Present",
-    "type": "Full-time",
-    "responsibilities": [
-      "Led development of scalable web applications using React and Node.js",
-      "Architected RESTful APIs serving 100k+ daily active users",
-      "Mentored junior developers and conducted code reviews",
-      "Implemented CI/CD pipelines reducing deployment time by 40%"
-    ]
+  "id": 1,
+  "title": "Web Developer",
+  "company": "Rejeki Barokah",
+  "location": "Jombang, Jawa Timur",
+  "period": "2025",
+  "type": "Freelance",
+  "responsibilities": [
+    "Consulted customer interest",
+    "Designed ui website that customers wants",
+    "Created code that related with the desaign and structure",
+    "Consulted the result and upadated some minor mistakes"
+
+
+  ]
   },
   {
     "id": 2,
-    "title": "Full-Stack Developer",
-    "company": "Digital Agency XYZ",
-    "location": "Bandung, Indonesia",
-    "period": "2021 - 2023",
+    "title": "Transportation Staff",
+    "company": "Toll Global Forwarding",
+    "location": "Sydney, Australia",
+    "period": "2024-2025",
     "type": "Full-time",
     "responsibilities": [
-      "Built and maintained 10+ client websites using React and Express.js",
-      "Integrated third-party APIs including payment gateways and social media",
-      "Optimized database queries improving performance by 30%",
-      "Collaborated with UI/UX designers to implement pixel-perfect designs"
+      "Received items from other country and checked properly",
+      "Splited the items depend on customer orders",
+      "Scaned and packed items as Australian standart then sent to airport ",
+      "Reported to the manager anythings about transportation"
     ]
   },
   {
     "id": 3,
-    "title": "Frontend Developer",
-    "company": "Startup Hub",
-    "location": "Remote",
-    "period": "2020 - 2021",
+    "title": "Production Staff",
+    "company": "Baiada Poultry Australia",
+    "location": "Tamworth,NSW, Australia",
+    "period": "2022-2023",
+    "type": "Full-time",
+    "responsibilities": [
+      "Mixed and measured souce for chicken depend on customers request",
+      "Mixed chicken with the special souce for customers",
+      "Checked the quality of chicken properly as Australian Standart",
+      "Sending covered chicken to other staff and then delivered to customers"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Field Assistance",
+    "company": "ITS ",
+    "location": "Lumpur Lapindo,Sidoarjo",
+    "period": "2021",
     "type": "Freelance",
     "responsibilities": [
-      "Developed responsive web interfaces for various startup clients",
-      "Converted Figma/Adobe XD designs into functional React components",
-      "Ensured cross-browser compatibility and mobile responsiveness",
-      "Delivered 15+ projects on time with client satisfaction rate of 95%"
+      "Measured surface land using electromagnetic, GPR, Seismic and Geology ",
+      "Guided students to measure properly",
+      "Data processing using geophysics softwere",
+      "Reported to lecturer about day process of acquisition"
     ]
   }
+  
 ]
